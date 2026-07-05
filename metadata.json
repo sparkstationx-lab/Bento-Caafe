@@ -1,0 +1,8 @@
+{
+  "name": "Bento Cafe",
+  "description": "A minimalist, high-converting Japanese-inspired bento and specialty coffee cafe website featuring a visual menu, business hours, and WhatsApp inquiry management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

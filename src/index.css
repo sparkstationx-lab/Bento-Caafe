@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Roboto", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Playfair Display", serif;
+  
+  --color-brand-gold: #FFC107;         /* Bright, warm, attention-grabbing - buttons, icons, highlights */
+  --color-brand-black: #0D0D0D;        /* Strong, elegant, premium background & text */
+  --color-brand-rich-brown: #4E2C0E;   /* Warm, earthy, coffee-inspired - headings, accents, sections */
+  --color-brand-coffee: #8B4513;       /* Inviting, rich, comforting - cards, borders, hover effects */
+  --color-brand-cream: #FFF6E5;        /* Soft, warm, balanced light tone - light backgrounds, sections, cards */
+  --color-brand-green: #6BAA3A;        /* Fresh, natural, healthy accent - badges, offers, fresh details */
+  --color-brand-light-gold: #FFD966;   /* Soft highlight, premium hover & gradients */
+}
+
+/* Elegant minimalist scrollbar utility */
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.animate-spin-slow {
+  animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
